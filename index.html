@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Зелёный дом — интернет-магазин растений</title>
+  <link rel="icon" href="event-icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  <header class="event-header">
+  <img class="event-icon" src="event-icon.svg" alt="Значок магазина" width="48" height="48">
+  <p class="event-tagline">Интернет-магазин растений</p>
+  <p class="favorites-counter">Избранное (<span id="favorites-count">0</span>)</p>
+</header>
+
+<img class="event-cover" src="plant-exhibiton.jpg" alt="Комнатные растения на выставке">
+
+</head>
+<body>
+  <header class="event-header">
+    <img class="event-icon" src="event-icon.svg" alt="Значок магазина" width="48" height="48">
+    <p class="event-tagline">Интернет-магазин растений</p>
+    <p class="favorites-counter">Избранное (<span id="favorites-count">0</span>)</p>
+  </header>
+
+  <label class="filter">
+    <input type="checkbox" id="favorites-only">
+    Только избранное
+  </label>
+
+  <p id="favorites-empty" hidden>В избранном пока пусто</p>
+
+  <main class="catalog">
+    <article class="product-card">
+      <h3>Папоротник нефролепис</h3>
+      <p>690 ₽</p>
+      <button type="button" class="favorite-button" aria-label="В избранном" aria-pressed="false">♡</button>
+    </article>
+
+    <article class="product-card">
+      <h3>Монстера деликатесная</h3>
+      <p>1 290 ₽</p>
+      <button type="button" class="favorite-button" aria-label="В избранном" aria-pressed="false">♡</button>
+    </article>
+
+    <article class="product-card">
+      <h3>Сансевиерия трёхполосная</h3>
+      <p>840 ₽</p>
+      <button type="button" class="favorite-button" aria-label="В избранном" aria-pressed="false">♡</button>
+    </article>
+  </main>
+</body>
+</html>
